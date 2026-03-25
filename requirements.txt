@@ -1,0 +1,9 @@
+youtube-transcript-api
+huggingface_hub 
+
+torch
+transformers
+ffmpeg-python
+soundfile
+yt-dlp
+numpy
